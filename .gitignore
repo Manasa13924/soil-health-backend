@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.env.local
+venv/
+.venv/
+
+*.pth
+*.pt
+*.h5
+*.onnx
+*.pkl
